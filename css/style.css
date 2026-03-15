@@ -15,7 +15,7 @@
   --text3: #3d5e58;
   --glow: 0 0 12px #1affe466, 0 0 28px #1affe422;
   --glow2: 0 0 12px #ff2d7866;
-  --top-h: 52px;
+  --top-h: 0px;
   --nav-h: 66px;
   --mini-h: 60px;
   --safe: env(safe-area-inset-bottom, 0px);
